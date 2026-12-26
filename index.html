@@ -1,0 +1,142 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Daily Tasks | Todo Application</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <h1>My Daily Tasks</h1>
+            <p>Organize your day, achieve your goals.</p>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="container">
+
+        <!-- Add Task Section -->
+        <section class="add-task-section">
+            <h2>Add a New Task</h2>
+
+            <form class="task-form">
+
+                <div class="form-group">
+                    <label for="task-title">Task Title</label>
+                    <input
+                        type="text"
+                        id="task-title"
+                        placeholder="Enter your task..."
+                        required
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="due-date">Due Date</label>
+                    <input type="date" id="due-date" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="priority">Priority</label>
+                    <select id="priority">
+                        <option value="">Select Priority</option>
+                        <option value="low">Low</option>
+                        <option value="medium">Medium</option>
+                        <option value="high">High</option>
+                    </select>
+                </div>
+
+                <button type="submit" class="add-btn">
+                    + Add Task
+                </button>
+
+            </form>
+        </section>
+
+        <!-- Task List Section -->
+        <section class="tasks-section">
+
+            <div class="section-heading">
+                <h2>Your Tasks</h2>
+
+                <!-- Filter Buttons -->
+                <div class="filters">
+                    <button type="button" class="filter-btn active-filter">All</button>
+                    <button type="button" class="filter-btn">Active</button>
+                    <button type="button" class="filter-btn">Completed</button>
+                </div>
+            </div>
+
+            <!-- Task List -->
+            <ul class="task-list">
+
+               
+                <!-- Task 1 -->
+                <li class="task-item">
+                    <div class="task-info">
+                        <input type="checkbox" id="task2">
+                        <div>
+                            <label for="task2" class="task-title">
+                                Practice React Components
+                            </label>
+                            <p class="task-date">Due: 29 Dec 2026</p>
+                        </div>
+                    </div>
+                    <div class="task-actions">
+                        <span class="priority medium">Medium</span>
+                        <button type="button" class="edit-btn">Edit</button>
+                        <button type="button" class="delete-btn">Delete</button>
+                    </div>
+                </li>
+
+                <!-- Task 2 -->
+                <li class="task-item completed">
+                    <div class="task-info">
+                        <input type="checkbox" id="task3" checked>
+                        <div>
+                            <label for="task3" class="task-title">
+                                Read JavaScript Notes
+                            </label>
+                            <p class="task-date">Due: 26 Dec 2026</p>
+                        </div>
+                    </div>
+                    <div class="task-actions">
+                        <span class="priority low">Low</span>
+                        <button type="button" class="edit-btn">Edit</button>
+                        <button type="button" class="delete-btn">Delete</button>
+                    </div>
+                </li>
+
+                <!-- Task 3 -->
+                <li class="task-item">
+                    <div class="task-info">
+                        <input type="checkbox" id="task4">
+                        <div>
+                            <label for="task4" class="task-title">
+                                Build a Portfolio Website
+                            </label>
+                            <p class="task-date">Due: 30 Dec 2026</p>
+                        </div>
+                    </div>
+                    <div class="task-actions">
+                        <span class="priority high">High</span>
+                        <button type="button" class="edit-btn">Edit</button>
+                        <button type="button" class="delete-btn">Delete</button>
+                    </div>
+                </li>
+            </ul>
+        </section>
+
+    </main>
+    <!-- Footer -->
+    <footer class="footer">
+        <p>&copy; 2026 My Daily Tasks. Stay organized and productive!</p>
+    </footer>
+
+</body>
+</html>
